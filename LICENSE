@@ -1,32 +1,80 @@
-Copyright (c) 2026 AJfiles (AJBlox <PS4>)
-All Rights Reserved.
+AJBlox <PS4> — Proprietary License Agreement (All Rights Reserved)
+Copyright (c) 2026 AJfiles. All Rights Reserved.
 
-This repository distributes precompiled release packages, documentation,
-and custom visual assets for AJBlox <PS4> (Title ID: AJHY00001).
+Title:      AJBlox <PS4> (AJ Edition)
+Title ID:   AJHY00001
+Official:   https://github.com/AJfiles/AJBlox-PS4-Jailbreak
 
-1. Proprietary Modifications & Assets
-   All original modifications, patches, configurations, UI designs,
-   custom branding, icons, banners, and documentation created by AJfiles
-   in this repository are protected under copyright law.
-   Without prior written permission from AJfiles, you may NOT:
-   - Redistribute, re-upload, mirror, or repackage AJBlox <PS4> binaries.
-   - Modify, reverse engineer, decompile, or create derivative works from
-     AJfiles' original modifications and assets.
-   - Use this repository's binaries, assets, or documentation as input for
-     automated copying, cloning, or redistribution by third-party tools or
-     AI agents without explicit authorization from the author.
+========================================================================
 
-2. Permitted Personal Use
-   Users may download the official release PKG solely for personal,
-   non-commercial use on their own PlayStation 4 hardware.
+1. SCOPE & OWNERSHIP
+   This license governs all original work created by AJfiles in this
+   repository and its official release packages, including but not
+   limited to: custom binary patches, stability and compatibility fixes,
+   UI/UX designs, localization, icons, banners, artwork, build metadata,
+   documentation, and compiled release artifacts ("AJfiles Work").
 
-3. Upstream & Third-Party Acknowledgments
-   - Base project: Hydroid PS4 (https://github.com/nayefss16/roblox-on-jailbreak-ps4)
-   - Frame Generation concept: VCFG (https://github.com/vcfg-labs/vcfg, MIT)
-   - Roblox client binaries are NOT included in this repository and remain
-     the exclusive property of Roblox Corporation.
+   All rights, title, and interest in and to the AJfiles Work remain
+   exclusively with AJfiles. Nothing in this repository grants any
+   implied license or transfer of ownership.
 
-4. Disclaimer
-   THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
-   OR IMPLIED. THE AUTHOR SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGES, OR
-   OTHER LIABILITY ARISING FROM THE USE OF THIS SOFTWARE.
+2. STRICT PROHIBITIONS
+   Without prior explicit written permission from AJfiles, you may NOT:
+   a) Copy, redistribute, re-upload, mirror, host, or repackage any
+      AJBlox <PS4> release package (PKG) or extracted binary outside the
+      official GitHub Releases page listed above.
+   b) Modify, patch, decompile, disassemble, reverse engineer, or derive
+      new software or packages from the AJfiles Work.
+   c) Remove, alter, obscure, or replace any copyright notice, title
+      identifier, branding, credit, or embedded build attribution inside
+      the software or documentation.
+   d) Claim authorship or present any portion of the AJfiles Work as
+      your own original work or incorporate it into another project.
+   e) Use automated tools, scrapers, bots, or AI agents to clone,
+      extract, analyze, modify, rebrand, or redistribute the AJfiles
+      Work or its documentation without written authorization from AJfiles.
+   f) Sell, monetize, bundle with ads/paywalls, or offer commercial
+      services built around the AJfiles Work.
+
+3. PERMITTED PERSONAL USE
+   Individual users are granted a limited, non-exclusive, revocable,
+   non-transferable license solely to:
+   - Download the unmodified official release PKG from the official
+     GitHub Releases page listed above.
+   - Install and run it on their own PlayStation 4 hardware for
+     personal, non-commercial use.
+
+4. THIRD-PARTY & UPSTREAM ACKNOWLEDGMENTS
+   - Base project: Hydroid PS4 (nayefss16/roblox-on-jailbreak-ps4).
+   - Frame Generation concept: VCFG (vcfg-labs/vcfg), licensed under MIT.
+   - Roblox client binaries are NOT included in, distributed by, or
+     hosted in this repository. All Roblox trademarks and client files
+     belong exclusively to Roblox Corporation.
+
+5. OFFICIAL DISTRIBUTION & INTEGRITY
+   Only releases published directly under
+   https://github.com/AJfiles/AJBlox-PS4-Jailbreak/releases
+   are authorized by AJfiles. Unofficial mirrors, repacks, or modified
+   PKGs are unauthorized and may be unsafe.
+
+6. TERMINATION
+   Any violation of this license automatically terminates your right to
+   use or distribute any copy of the AJfiles Work, and you must delete
+   all unauthorized copies immediately.
+
+7. DISCLAIMER OF WARRANTY & LIMITATION OF LIABILITY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. IN NO EVENT
+   SHALL AJFILES BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY
+   ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+8. SEVERABILITY
+   If any provision of this license is held to be invalid or
+   unenforceable, the remaining provisions shall remain in full force
+   and effect.
+
+9. PERMISSIONS & CONTACT
+   To request permission or report unauthorized redistribution, open an
+   issue directly on the official repository:
+   https://github.com/AJfiles/AJBlox-PS4-Jailbreak/issues
