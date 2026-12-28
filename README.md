@@ -13,7 +13,7 @@
 
 **Base:** [Hydroid PS4 (`nayefss16/roblox-on-jailbreak-ps4`)](https://github.com/nayefss16/roblox-on-jailbreak-ps4) &nbsp;|&nbsp; **Release-only repository (PKG)**
 
-[🇪🇸 Español](#-español) &nbsp;•&nbsp; [🇺🇸 English](#-english)
+[🇪🇸 Español](#-español) &nbsp;•&nbsp; [🇺🇸 English](#-english) &nbsp;•&nbsp; [🇸🇦 العربية](#-العربية)
 
 </div>
 
@@ -34,7 +34,7 @@
 - **Inicio de sesión persistente:** La cuenta ya no se cierra al salir y volver a entrar a la aplicación ni al reiniciar la consola.
 - **Pantalla de carga limpia:** Eliminado el recuadro gris central con textos encimados.
 
-### ✨ Novedades de AJ Edition (`v04.00-AJ-REVISION-28`)
+### ✨ Novedades de AJ Edition (`v04.00-AJ-REVISION-29`)
 - **Idioma Español completo** (menú principal, herramientas, barra de carga y notificaciones del sistema) + Inglés y Árabe.
 - **Rediseño visual Azul Oscuro + Cian Neón** con logo e ícono propios (`AJBlox <PS4>`), badge dorado `AJ EDITION` y barra de carga centrada.
 - **Ventanitas desplegables al pulsar `X`** en todos los ajustes (Calidad gráfica, Distancia de render, Límite de FPS, Frame Gen, Controles e Idioma).
@@ -94,7 +94,7 @@
 - **Persistent login:** Your Roblox session now persists across app restarts and full console reboots.
 - **Clean loading screen:** Fixed the grey center box / overlapping text artifact.
 
-### ✨ Highlights (`v04.00-AJ-REVISION-28`)
+### ✨ Highlights (`v04.00-AJ-REVISION-29`)
 - **Spanish UI & notifications** alongside English and Arabic.
 - **Dark Navy + Neon Cyan redesign** with custom `AJBlox <PS4>` icon/banner, gold `AJ EDITION` badge, and centered progress bar.
 - **Modal popup pickers (`X`)** for Graphics Quality, Render Distance, FPS Limit, Frame Gen, Control Mode, and Language.
@@ -113,6 +113,46 @@
 - **AJ Edition (`AJBlox <PS4>`):** AJ (`@ajk.al`)
 - **Base project:** [Hydroid PS4 — nayefss16/roblox-on-jailbreak-ps4](https://github.com/nayefss16/roblox-on-jailbreak-ps4)
 - **Frame Generation engine concept:** VCFG (`vcfg-labs/vcfg`)
+
+---
+
+<div dir="rtl" align="right">
+
+## 🇸🇦 العربية
+
+### ✅ أبرز الإصلاحات مقارنة بالنسخة الأساسية
+- **استقرار طويل المدى (إصلاح التجمد والانهيار بعد 5–10 دقائق):** تم حل السبب الجذري لهبوط الإطارات (`60 → 4 → 1 FPS`) وتجمد زر PS وإعادة التشغيل القسري. تم الاختبار في جلسات طويلة متواصلة دون إغلاق مفاجئ.
+- **الصوت يعمل:** صوت واضح ومتزامن داخل الألعاب (تم التحقق في **DOORS** و **Leyendas Ninja** و **Apeirophobia**).
+- **بقاء تسجيل الدخول:** الحساب يبقى محفوظًا بعد إغلاق التطبيق وإعادة فتحه وبعد إعادة تشغيل الجهاز بالكامل.
+- **إصلاح شاشة التحميل:** إزالة المربع الرمادي في المنتصف وتداخل النصوص.
+
+### ✨ مميزات إصدار AJ (`v04.00-AJ-REVISION-29`)
+- **دعم اللغة الإسبانية والإنجليزية والعربية.**
+- **تصميم جديد باللون الأزرق الداكن والسيان النيون** مع شعار وأيقونة `AJBlox <PS4>` وشارة ذهبية `AJ EDITION` وشريط تحميل في المنتصف.
+- **نوافذ اختيار منبثقة بالزر `X`** لجميع إعدادات القائمة.
+- **وضوح دقة الرسم لكل وضع:** `Ultra Low 540p`، `Low 576p`، `Medium 720p`، `High 720p`، `Default 720p`.
+- **توليد الإطارات VCFG 2x اختياري** (`Off` / `Auto` / `2x`).
+- **عداد FPS بخط ناعم** مع اختصارات مباشرة أثناء اللعب (`L1+R1+أعلى/مثلث/أسفل/يمين`).
+- **مُعرّف خاص (`AJHY00001`)** يعمل بجانب `HYDR00001` و `CUSA99901` دون استبدالهما.
+- **فاحص تحديثات مدمج** يشير مباشرة إلى إصدارات `AJfiles/AJBlox-PS4-Jailbreak`.
+
+### 🖥️ بيئة الاختبار
+- **الجهاز:** PlayStation 4 Pro (FW **9.00**، GoldHEN)
+- **دقة الإخراج:** `1080p` (دقة الرسم الداخلية **`720p`** أو `540p/576p` في الأوضاع المنخفضة)
+- **الأداء المقاس (DOORS، `Medium 720p`):** **`27.3 دقيقة` / `90,600` إطار**، بمتوسط **`55.22 FPS`** و **`92.3%`** من الوقت ≥ 55 FPS، مع زر PS مستجيب وإغلاق نظيف.
+
+### 📥 التثبيت
+1. نزّل أحدث ملف `.pkg` من صفحة **[Releases](https://github.com/AJfiles/AJBlox-PS4-Jailbreak/releases/latest)**.
+2. انقله إلى USB أو عبر FTP إلى `/data/pkg/`.
+3. ثبّته من **GoldHEN → Package Installer**.
+4. افتح **AJBlox `<PS4>`**: عند أول تشغيل سيتم تنزيل عميل Roblox الرسمي لـ Android `x86_64` تلقائيًا.
+
+### ⚠️ ملاحظات معروفة
+- بعض البطاقات الجديدة المضافة في إصدار AJ (دليل الاختصارات وبطاقة `AJ Surprise`) تُعرض بالحروف اللاتينية لأن أطلس الخط العربي المدمج (`ui_ar.ztex`) ثابت من المشروع الأساسي.
+- وضع **Vulkan Native** معطّل لتفادي خطأ `CE-34878-0` على PS4.
+- عداد GoldHEN يعرض `0.00` (استخدم عداد AJBlox المدمج عبر `L1 + R1 + أعلى`).
+
+</div>
 
 <div align="center">
 <sub>Compatibilidad homebrew únicamente — no contiene binarios de Roblox ni modificaciones para trampas. / Homebrew compatibility project only — contains no Roblox binaries or cheats.</sub>
