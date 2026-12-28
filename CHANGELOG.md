@@ -2,8 +2,8 @@
 
 Base: [Hydroid PS4 (`nayefss16/roblox-on-jailbreak-ps4`)](https://github.com/nayefss16/roblox-on-jailbreak-ps4)
 
-## `v04.00-AJ-REVISION-27` (Current Release)
-- **Update checker redirected** to `AJfiles/AJBlox-PS4-Jailbreak` releases.
+## `v04.00-AJ-REVISION-28` (Current Release)
+- **Update checker localized to Spanish** and displayed repository URL updated to `github.com/AJfiles/AJBlox-PS4-Jailbreak` (also localized log uploader status messages).
 - **Official rebrand:** `AJBlox <PS4>` (`AJHY00001`), version `04.00`, custom splash banner, menu background, neon logo icon, and proper credit to `Base: Hydroid (nayefss16)`.
 - **Major stability & crash fixes:**
   - Resolved the `~5–10 min` freeze/crash (`60 → 4 → 1 FPS` + frozen PS button) across multiple games (DOORS, Leyendas Ninja, Apeirophobia).
