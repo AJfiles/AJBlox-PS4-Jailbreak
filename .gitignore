@@ -1,0 +1,9 @@
+*.pkg
+*.apk
+*.so
+*.oelf
+*.elf
+*.bin
+cookie.txt
+user.txt
+*.log
