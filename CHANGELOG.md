@@ -2,22 +2,10 @@
 
 Base: [Hydroid PS4 (`nayefss16/roblox-on-jailbreak-ps4`)](https://github.com/nayefss16/roblox-on-jailbreak-ps4)
 
-## `v04.00-AJ-REVISION-30` (Current Release)
-- **Removed `Send Log to Dev`** menu option for a cleaner 10-row launcher layout.
-- **Embedded build attribution signature** (`AJBlox <PS4>`, `v04.00-AJ-REVISION-30`, `AJHY00001`) inside the binary.
-- **Restored optimal APK download buffer sizes** (`64 KiB` chunk / `256 KiB` I/O buffer) and full Spanish localization on updater messages.
-- **Official rebrand:** `AJBlox <PS4>` (`AJHY00001`), version `04.00`, custom splash banner, menu background, neon logo icon, and proper credit to `Base: Hydroid (nayefss16)`.
-- **Major stability & crash fixes:**
-  - Resolved the `~5–10 min` freeze/crash (`60 → 4 → 1 FPS` + frozen PS button) across multiple games (DOORS, Leyendas Ninja, Apeirophobia).
-  - Verified **`27.3 min` / `90,600` continuous frames** in DOORS (`55.22 FPS` avg, `92.3%` ≥ 55 FPS) on PS4 Pro FW 9.00 (`1080p` output, `720p` render) with responsive PS button and clean exit.
-- **Audio:** Working & synced in-game audio across multiple titles.
-- **Persistent login:** Account session persists cleanly across app restarts and full console reboots.
-- **Loading screen artifact fixed:** Grey center box / overlapping text eliminated.
-- **UI & UX upgrades:**
-  - Full Spanish language (`Espanol`) for menus, tools, loading bars, and system notifications.
-  - Dark Navy + Neon Cyan redesign with gold `AJ EDITION` badge and centered progress bar.
-  - Popup modal pickers (`X`) on all configuration options.
-  - Clear render resolution labels: `Ultra Low 540p`, `Low 576p`, `Medium 720p`, `High 720p`, `Default 720p`.
-  - Smooth TrueType FPS HUD font with live hotkeys (`L1+R1+Up/Triangle/Down/Right`) and on-screen guide card.
-  - Dedicated `AJ Surprise` pill card (`Hold Triangle 2s` in main menu).
-  - Locked renderer to stable `OpenGL ES (Zink)` (`720p`) to avoid `CE-34878-0` from Native Vulkan.
+## `v04.00-AJ-REVISION-31` (Current Release)
+- **Interactive In-Game Quick HUD Menu (`L1 + R1 + △`):** Real floating neon menu directly over the game to toggle FPS HUD (`ON/OFF`), Style (`FPS Only` / `FPS+Res` / `Full`), Size (`Small` / `Normal` / `Large`), Position (6 corners/centers), live Frame Gen 2x (`Off` / `Auto` / `2x`), and clean exit — without passing menu inputs to the game behind it.
+- **Disabled background diagnostic telemetry** for cleaner performance and less disk I/O during gameplay.
+- **Protected Mesa shader cache:** *Clear Cache* now cleans only temporary files and preserves compiled shaders so subsequent game launches stay smooth.
+- **Smoother initial audio buffering** during heavy scene loads (`48 kHz` stereo output).
+- **Numeric revision comparison** in the built-in GitHub update checker (`REVISION-99` → `REVISION-100` safe).
+- **Removed `Send Log to Dev`** option (10-row layout) and embedded build attribution signature.
