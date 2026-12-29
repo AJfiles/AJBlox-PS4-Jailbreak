@@ -34,7 +34,7 @@
 - **Inicio de sesión persistente:** La cuenta ya no se cierra al salir y volver a entrar a la aplicación ni al reiniciar la consola.
 - **Pantalla de carga limpia:** Eliminado el recuadro gris central con textos encimados.
 
-### ✨ Novedades de AJ Edition (`v04.00-AJ-REVISION-39`)
+### ✨ Novedades de AJ Edition (`v04.00-AJ-REVISION-40`)
 - **Idioma Español completo** (menú principal, herramientas, barra de carga y notificaciones del sistema) + Inglés y Árabe.
 - **Rediseño visual Azul Oscuro + Cian Neón** con logo e ícono propios (`AJBlox <PS4>`), badge dorado `AJ EDITION` y barra de carga centrada.
 - **Ventanitas desplegables al pulsar `X`** en todos los ajustes (Calidad gráfica, Distancia de render, Límite de FPS, Frame Gen, Controles e Idioma).
@@ -90,7 +90,7 @@
 - **Persistent login:** Your Roblox session now persists across app restarts and full console reboots.
 - **Clean loading screen:** Fixed the grey center box / overlapping text artifact.
 
-### ✨ Highlights (`v04.00-AJ-REVISION-39`)
+### ✨ Highlights (`v04.00-AJ-REVISION-40`)
 - **Spanish UI & notifications** alongside English and Arabic.
 - **Dark Navy + Neon Cyan redesign** with custom `AJBlox <PS4>` icon/banner, gold `AJ EDITION` badge, and centered progress bar.
 - **Modal popup pickers (`X`)** for Graphics Quality, Render Distance, FPS Limit, Frame Gen, Control Mode, and Language.
@@ -122,7 +122,7 @@
 - **بقاء تسجيل الدخول:** الحساب يبقى محفوظًا بعد إغلاق التطبيق وإعادة فتحه وبعد إعادة تشغيل الجهاز بالكامل.
 - **إصلاح شاشة التحميل:** إزالة المربع الرمادي في المنتصف وتداخل النصوص.
 
-### ✨ مميزات إصدار AJ (`v04.00-AJ-REVISION-39`)
+### ✨ مميزات إصدار AJ (`v04.00-AJ-REVISION-40`)
 - **دعم اللغة الإسبانية والإنجليزية والعربية.**
 - **تصميم جديد باللون الأزرق الداكن والسيان النيون** مع شعار وأيقونة `AJBlox <PS4>` وشارة ذهبية `AJ EDITION` وشريط تحميل في المنتصف.
 - **نوافذ اختيار منبثقة بالزر `X`** لجميع إعدادات القائمة.
