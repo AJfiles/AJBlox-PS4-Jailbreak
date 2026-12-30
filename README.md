@@ -26,7 +26,7 @@
 
 ## 🇪🇸 Español
 
-### ✨ Funciones principales (`v04.00-AJ-REVISION-47`)
+### ✨ Funciones principales (`v04.00-AJ-REVISION-48`)
 - **Estabilidad en sesiones largas:** optimizado para jugar partidas prolongadas sin congelamientos ni cierres inesperados.
 - **Audio funcionando:** sonido sincronizado en los juegos con protección ante cortes.
 - **Inicio de sesión persistente:** tu cuenta se mantiene guardada al cerrar y reabrir la aplicación o reiniciar la consola.
@@ -63,7 +63,7 @@
 
 ## 🇺🇸 English
 
-### ✨ Features (`v04.00-AJ-REVISION-47`)
+### ✨ Features (`v04.00-AJ-REVISION-48`)
 - **Long-session stability** and **working, synced audio**.
 - **Persistent login** across app restarts and console reboots.
 - **Languages:** Spanish, English, and Arabic.
@@ -87,7 +87,7 @@
 
 ## 🇸🇦 العربية
 
-### ✨ المميزات (`v04.00-AJ-REVISION-47`)
+### ✨ المميزات (`v04.00-AJ-REVISION-48`)
 - **استقرار طويل المدى** و**صوت يعمل ومتزامن** داخل الألعاب.
 - **حفظ تسجيل الدخول** بعد إغلاق التطبيق أو إعادة تشغيل الجهاز.
 - **اللغات:** الإسبانية والإنجليزية والعربية.
